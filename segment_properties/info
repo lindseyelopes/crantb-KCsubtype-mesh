@@ -1,0 +1,17 @@
+{
+  "@type": "neuroglancer_segment_properties",
+  "inline": {
+    "ids": [
+      "255"
+    ],
+    "properties": [
+      {
+        "id": "label",
+        "type": "label",
+        "values": [
+          "PLCe_mask_frequency_N16_blur_s2_thr_0.4_to_CRANTb_label_255"
+        ]
+      }
+    ]
+  }
+}
